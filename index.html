@@ -1,0 +1,931 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yiyan Xu (许艺龑) — Academic Homepage</title>
+  <meta name="description" content="Yiyan Xu (许艺龑) is a Ph.D. student at USTC working on Controllable & Personalized Visual Generation, Multimodal Understanding & Reasoning, and Agentic Generative Systems.">
+  <link rel="icon" type="image/png" href="assets/avatar-sketch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=IBM+Plex+Mono:wght@400;500&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Serif+SC:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=19">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Minimal Sticky Navigation -->
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Yiyan Xu Home">
+        <span class="brand-avatar-wrap">
+          <img class="brand-avatar" src="assets/avatar-sketch.png" alt="" width="36" height="36">
+          <span class="brand-greeting" id="brand-greeting" role="status" aria-live="polite"></span>
+        </span>
+        <span class="brand-name">Yiyan Xu</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#news">News</a>
+        <a href="#publications">Publications</a>
+        <a href="#experience">Experience</a>
+        <a href="#honors-services">Honors &amp; Services</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero / Bio -->
+    <section class="hero wrap">
+      <div class="hero-header">
+        <p class="kicker">
+          <span>Ph.D. Student</span>
+          <span class="kicker-sep">/</span>
+          <span>University of Science and Technology of China</span>
+        </p>
+      </div>
+
+      <div class="hero-grid">
+        <div class="hero-content">
+          <h1 class="hero-title">
+            Yiyan Xu
+            <span class="hero-cn" lang="zh-Hans">许艺龑</span>
+          </h1>
+
+          <p class="hero-lead">
+            I am a Ph.D. student in the
+            <a class="inline-link" href="https://hexiangnan.github.io/" target="_blank" rel="noopener">Lab for Data Science (LDS)</a>
+            at
+            <a class="inline-link" href="https://www.ustc.edu.cn/" target="_blank" rel="noopener">University of Science and Technology of China (USTC)</a>,
+            advised by
+            <a class="inline-link" href="https://scholar.google.com/citations?user=Ma5DtmoAAAAJ&hl=en&oi=ao" target="_blank" rel="noopener">Prof. Wenjie Wang</a>
+            and
+            <a class="inline-link" href="https://scholar.google.com/citations?user=QePM4u8AAAAJ&hl=en" target="_blank" rel="noopener">Prof. Fuli Feng</a>.
+            Currently, I am a Visiting Student at the
+            CCVL Research Group, Johns Hopkins University,
+            working on interactive video world models with
+            <a class="inline-link" href="https://scholar.google.com/citations?user=Hbf-SoAAAAAJ&hl=en&oi=ao" target="_blank" rel="noopener">Sucheng Ren</a>,
+            <a class="inline-link" href="https://scholar.google.com/citations?user=xShOcrsAAAAJ&hl=zh-CN" target="_blank" rel="noopener">Feng Wang</a>,
+            and
+            <a class="inline-link" href="https://scholar.google.com/citations?user=FJ-huxgAAAAJ&hl=en&oi=ao" target="_blank" rel="noopener">Prof. Alan Yuille</a>.
+            I am also a Research Intern at KlingAI, mentored by
+            <a class="inline-link" href="https://scholar.google.com/citations?hl=en&user=3vvZdy8AAAAJ&view_op" target="_blank" rel="noopener">Qiulin Wang</a>
+            and
+            <a class="inline-link" href="https://scholar.google.com/citations?user=FQgZpQoAAAAJ&hl=en&oi=ao" target="_blank" rel="noopener">Xintao Wang</a>.
+          </p>
+
+          <p class="hero-bio">
+            Previously, I spent a very fruitful time visiting the NExT++ Center at National University of Singapore,
+            advised by
+            <a class="inline-link" href="https://scholar.google.com/citations?user=-rxzvfcAAAAJ&hl=en&oi=ao" target="_blank" rel="noopener">Dr. Fengbin Zhu</a>
+            and
+            <a class="inline-link" href="https://scholar.google.com/citations?user=Z9DWCBEAAAAJ&hl=en&oi=ao" target="_blank" rel="noopener">Prof. Tat-Seng Chua</a>.
+            Before my Ph.D., I received my B.S. in Mathematics and Applied Mathematics from QianWeiChang College,
+            Shanghai University.
+          </p>
+        </div>
+
+        <!-- Portrait + Profile Links -->
+        <aside class="hero-aside">
+          <div class="portrait-wrap">
+            <figure class="portrait-frame">
+              <img src="assets/avatar.jpg" alt="Portrait of Yiyan Xu" width="200" height="200" loading="eager">
+            </figure>
+          </div>
+
+          <div class="profile-links" aria-label="Contact and academic profiles">
+            <button type="button" class="email-copy-btn" data-copy="yiyanxu24@gmail.com" aria-label="Copy email address yiyanxu24@gmail.com">
+              <svg viewBox="0 0 22 22" width="16" height="16" fill="none" aria-hidden="true">
+                <rect x="2.6" y="4.8" width="16.8" height="12.4" rx="2.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M3.5 6.4 C6.8 9.2 9.2 11 11 11.7 C12.8 11 15.2 9.2 18.5 6.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span class="email-text">yiyanxu24@gmail.com</span>
+              <svg class="copy-icon" viewBox="0 0 20 20" width="14" height="14" fill="none" aria-hidden="true">
+                <rect x="7" y="7" width="9.5" height="9.5" rx="1.8" stroke="currentColor" stroke-width="1.45"/>
+                <path d="M5.2 13 C4.2 13 3.5 12.3 3.5 11.3 L3.5 5.2 C3.5 4.2 4.2 3.5 5.2 3.5 L11.3 3.5 C12.3 3.5 13 4.2 13 5.2" stroke="currentColor" stroke-width="1.45" stroke-linecap="round"/>
+              </svg>
+            </button>
+
+            <div class="social-row">
+              <a class="social-pill" href="https://scholar.google.com/citations?user=D3EVI7YAAAAJ&hl=en" target="_blank" rel="noopener">
+                <svg viewBox="0 0 22 22" width="16" height="16" fill="none" aria-hidden="true">
+                  <path d="M2.5 8.8 L11 4.4 L19.5 8.8 L11 13.2 Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M5.6 10.6 L5.6 15.4 C7.5 16.9 9.3 17.5 11 17.5 C12.7 17.5 14.5 16.9 16.4 15.4 L16.4 10.6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M19.2 9.2 L19.2 14.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+                <span>Google Scholar</span>
+              </a>
+
+              <a class="social-pill" href="https://github.com/YiyanXu" target="_blank" rel="noopener">
+                <svg viewBox="0 0 22 22" width="16" height="16" fill="none" aria-hidden="true">
+                  <path d="M9.2 17.8 C5.6 18.8 5.4 15.9 3.8 15.4 M13.4 19.2 L13.4 16.3 C13.5 15.3 13.2 14.4 12.6 13.8 C15.2 13.5 17.8 12.4 17.8 8.3 C17.8 7.1 17.4 6 16.6 5.2 C16.9 4.3 16.8 3.2 16.4 2.4 C16.4 2.4 15.4 2.1 13.3 3.5 C11.7 3.1 10 3.1 8.4 3.5 C6.3 2.1 5.3 2.4 5.3 2.4 C4.9 3.2 4.8 4.3 5.1 5.2 C4.3 6 3.9 7.1 3.9 8.3 C3.9 12.4 6.5 13.5 9.1 13.8 C8.5 14.4 8.2 15.3 8.3 16.3 L8.3 19.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span>GitHub</span>
+              </a>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Notion-style understated Research Vision Callout -->
+      <aside class="vision-callout" aria-label="Research Vision">
+        <span class="vision-icon" aria-hidden="true">
+          <svg viewBox="0 0 28 28" width="22" height="22" fill="none">
+            <path d="M14 4.2 C9.6 4.2 6.8 7.5 7 11.4 C7.1 14 8.7 15.6 9.8 17.5 C10.4 18.6 10.7 19.6 10.8 20.5 L17.3 20.4 C17.5 19.4 17.8 18.5 18.4 17.5 C19.5 15.6 21.1 13.8 21 11.2 C20.9 7.4 18.2 4.2 14 4.2 Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M11 23.2 C12.8 23.5 15.2 23.5 17 23.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M14 1.6 L14 2.7 M4.2 11 L3 11 M25 11 L23.8 11 M6.4 5.2 L5.5 4.4 M21.6 5.2 L22.5 4.4" stroke="var(--accent)" stroke-width="1.35" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <p>
+          <strong>Research Vision</strong> — Advancing visual generation toward
+          <strong>intelligent generative systems</strong>, where generative
+          foundation models and agentic systems understand complex human intentions, reason over
+          visual dynamics, and adapt gracefully to individual creators. Currently, I am also
+          particularly interested in <strong>world models</strong> and <strong>Code2Video</strong>.
+        </p>
+      </aside>
+    </section>
+
+    <!-- 01 News -->
+    <section class="section wrap reveal" id="news">
+      <div class="section-head">
+        <div class="section-title-group">
+          <h2>News</h2>
+        </div>
+        <p class="section-note">Selected milestones &amp; updates.</p>
+      </div>
+
+      <ol class="news-list" id="news-list">
+        <li class="news-item">
+          <time class="news-date" datetime="2026-11">Nov 2026</time>
+          <p class="news-text">
+            <a class="inline-link" href="https://arxiv.org/abs/2605.12088" target="_blank" rel="noopener">UniCustom</a> received the <mark class="notion-mark notion-mark-award">Outstanding Paper Award</mark> at the <strong>2026 International Conference on AI for Engineering</strong>!
+          </p>
+        </li>
+        <li class="news-item">
+          <time class="news-date" datetime="2026-10">Oct 2026</time>
+          <p class="news-text">
+            Joined the <strong>CCVL Research Group at Johns Hopkins University</strong> as a Visiting Student.
+          </p>
+        </li>
+        <li class="news-item">
+          <time class="news-date" datetime="2026-09">Sep 2026</time>
+          <p class="news-text">
+            <a class="inline-link" href="https://arxiv.org/abs/2605.12088" target="_blank" rel="noopener">UniCustom</a> was accepted by <strong>NeurIPS 2026</strong>!
+          </p>
+        </li>
+        <li class="news-item">
+          <time class="news-date" datetime="2026-03">Mar 2026</time>
+          <p class="news-text">
+            Released <a class="inline-link" href="https://arxiv.org/abs/2603.02137" target="_blank" rel="noopener">NextAds</a> on arXiv.
+          </p>
+        </li>
+        <li class="news-item">
+          <time class="news-date" datetime="2025-11">Nov 2025</time>
+          <p class="news-text">
+            <a class="inline-link" href="https://arxiv.org/abs/2508.05129" target="_blank" rel="noopener">PaperEval</a> was accepted by <strong>AAAI 2026</strong> as an <mark class="notion-mark">Oral</mark>!
+          </p>
+        </li>
+        <li class="news-item">
+          <time class="news-date" datetime="2025-10">Oct 2025</time>
+          <p class="news-text">
+            Honored to receive the <strong>National Scholarship (Top 2%)</strong> at USTC.
+          </p>
+        </li>
+        <li class="news-item">
+          <time class="news-date" datetime="2025-07">Jul 2025</time>
+          <p class="news-text">
+            <a class="inline-link" href="https://arxiv.org/abs/2504.17349" target="_blank" rel="noopener">DRC</a> was accepted by <strong>ACM MM 2025</strong> as an <mark class="notion-mark">Oral</mark>, and joined <strong>KlingAI</strong> as a Research Intern.
+          </p>
+        </li>
+        <li class="news-item news-extra" hidden>
+          <time class="news-date" datetime="2025-05">May 2025</time>
+          <p class="news-text">
+            <a class="inline-link" href="https://arxiv.org/abs/2503.02614" target="_blank" rel="noopener">Personalized Generation in Large Model Era: A Survey</a> was accepted by <strong>ACL 2025</strong>.
+          </p>
+        </li>
+        <li class="news-item news-extra" hidden>
+          <time class="news-date" datetime="2025-02">Feb 2025</time>
+          <p class="news-text">
+            Joined the <strong>NExT++ Center at National University of Singapore</strong> as a Visiting Student.
+          </p>
+        </li>
+        <li class="news-item news-extra" hidden>
+          <time class="news-date" datetime="2025-01">Jan 2025</time>
+          <p class="news-text">
+            <a class="inline-link" href="https://arxiv.org/abs/2410.14170" target="_blank" rel="noopener">Pigeon</a> was accepted by <strong>WWW 2025</strong> as an <mark class="notion-mark">Oral</mark>!
+          </p>
+        </li>
+        <li class="news-item news-extra" hidden>
+          <time class="news-date" datetime="2024-03">Mar 2024</time>
+          <p class="news-text">
+            <a class="inline-link" href="https://arxiv.org/abs/2402.17279" target="_blank" rel="noopener">DiFashion</a>, my first lead-authored work, was accepted by <strong>SIGIR 2024</strong>!
+          </p>
+        </li>
+        <li class="news-item news-extra" hidden>
+          <time class="news-date" datetime="2022-09">Sep 2022</time>
+          <p class="news-text">
+            Joined the <a class="inline-link" href="https://hexiangnan.github.io/" target="_blank" rel="noopener">USTC Lab for Data Science (LDS)</a>, fortunate to be advised by <a class="inline-link" href="https://scholar.google.com/citations?user=QePM4u8AAAAJ&hl=en&oi=ao" target="_blank" rel="noopener">Prof. Fuli Feng</a> and <a class="inline-link" href="https://scholar.google.com/citations?user=Ma5DtmoAAAAJ&hl=en&oi=ao" target="_blank" rel="noopener">Prof. Wenjie Wang</a>.
+          </p>
+        </li>
+      </ol>
+
+      <div class="news-footer">
+        <button type="button" class="text-toggle-btn" id="news-toggle" aria-expanded="false">
+          <span>Show earlier news (5)</span>
+          <svg viewBox="0 0 16 16" width="13" height="13" fill="none" aria-hidden="true">
+            <path d="M4 6 L8 10 L12 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- 02 Publications -->
+    <section class="section wrap reveal" id="publications">
+      <div class="section-head">
+        <div class="section-title-group">
+          <h2>Publications</h2>
+        </div>
+        <p class="section-note">* equal contribution &nbsp;·&nbsp; † corresponding author</p>
+      </div>
+
+      <!-- Filter Bar -->
+      <div class="filter-bar" role="tablist" aria-label="Filter publications by research area">
+        <button type="button" class="filter-tab is-active" role="tab" aria-selected="true" data-filter="all">
+          All <span class="tab-count">10</span>
+        </button>
+        <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="visual">
+          Visual Generation <span class="tab-count">6</span>
+        </button>
+        <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="llm">
+          LLMs <span class="tab-count">1</span>
+        </button>
+        <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="rec">
+          Recommendation <span class="tab-count">3</span>
+        </button>
+      </div>
+
+      <ol class="pub-list" id="pub-list">
+        <!-- 1. NextAds -->
+        <li class="pub-item" id="pub-nextads" data-category="visual">
+          <button type="button" class="pub-thumb-btn" data-lightbox-src="assets/papers/nextads.png" data-lightbox-title="NextAds: Towards Next-Generation Personalized Video Advertising" aria-label="Enlarge overview figure for NextAds">
+            <img src="assets/papers/nextads.png" alt="Framework diagram of NextAds" loading="lazy">
+            <span class="thumb-zoom-hint" aria-hidden="true">
+              <svg viewBox="0 0 18 18" width="13" height="13" fill="none">
+                <circle cx="8" cy="8" r="4.8" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M11.6 11.6 L15.5 15.5 M8 6 L8 10 M6 8 L10 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </span>
+          </button>
+
+          <div class="pub-body">
+            <div class="pub-meta">
+              <span class="venue-tag">arXiv 2026</span>
+              <span class="status-tag">Preprint</span>
+              <span class="cat-tag">Visual Generation</span>
+            </div>
+            <h3 class="pub-title">
+              <a href="https://arxiv.org/abs/2603.02137" target="_blank" rel="noopener">
+                NextAds: Towards Next-Generation Personalized Video Advertising
+              </a>
+            </h3>
+            <p class="pub-authors">
+              <strong class="me">Yiyan Xu</strong>, Ruoxuan Xia, Wuqiang Zheng, Fengbin Zhu, Wenjie Wang, Fuli Feng
+            </p>
+            <div class="pub-actions">
+              <a class="pub-link" href="https://arxiv.org/abs/2603.02137" target="_blank" rel="noopener">arXiv</a>
+              <a class="pub-link" href="https://ruoxuanxia.github.io/NextAds/" target="_blank" rel="noopener">Project Page</a>
+              <button type="button" class="pub-link bibtex-toggle" aria-expanded="false">BibTeX</button>
+            </div>
+            <div class="bibtex-box" hidden>
+              <div class="bibtex-head">
+                <span>BibTeX</span>
+                <button type="button" class="bibtex-copy-btn">Copy</button>
+              </div>
+              <pre><code>@article{xu2026nextads,
+  title={NextAds: Towards Next-Generation Personalized Video Advertising},
+  author={Xu, Yiyan and Xia, Ruoxuan and Zheng, Wuqiang and Zhu, Fengbin and Wang, Wenjie and Feng, Fuli},
+  journal={arXiv preprint arXiv:2603.02137},
+  year={2026}
+}</code></pre>
+            </div>
+          </div>
+        </li>
+
+        <!-- 2. UniCustom -->
+        <li class="pub-item" id="pub-unicustom" data-category="visual">
+          <button type="button" class="pub-thumb-btn" data-lightbox-src="assets/papers/unicustom.png" data-lightbox-title="UniCustom: Unified Visual Conditioning for Multi-Reference Image Generation" aria-label="Enlarge overview figure for UniCustom">
+            <img src="assets/papers/unicustom.png" alt="Framework diagram of UniCustom" loading="lazy">
+            <span class="thumb-zoom-hint" aria-hidden="true">
+              <svg viewBox="0 0 18 18" width="13" height="13" fill="none">
+                <circle cx="8" cy="8" r="4.8" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M11.6 11.6 L15.5 15.5 M8 6 L8 10 M6 8 L10 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </span>
+          </button>
+
+          <div class="pub-body">
+            <div class="pub-meta">
+              <span class="venue-tag venue-highlight">NeurIPS 2026</span>
+              <span class="cat-tag">Visual Generation</span>
+            </div>
+            <h3 class="pub-title">
+              <a href="https://arxiv.org/abs/2605.12088" target="_blank" rel="noopener">
+                UniCustom: Unified Visual Conditioning for Multi-Reference Image Generation
+              </a>
+            </h3>
+            <p class="pub-authors">
+              <strong class="me">Yiyan Xu</strong>, Qiulin Wang, Wenjie Wang, Yunyao Mao, Xintao Wang, Pengfei Wan, Kun Gai, Fuli Feng
+            </p>
+            <p class="pub-award">
+              Outstanding Paper Award, 2026 International Conference on AI for Engineering
+            </p>
+            <div class="pub-actions">
+              <a class="pub-link" href="https://arxiv.org/abs/2605.12088" target="_blank" rel="noopener">arXiv</a>
+              <a class="pub-link" href="https://yiyanxu.github.io/UniCustom/" target="_blank" rel="noopener">Project Page</a>
+              <button type="button" class="pub-link bibtex-toggle" aria-expanded="false">BibTeX</button>
+            </div>
+            <div class="bibtex-box" hidden>
+              <div class="bibtex-head">
+                <span>BibTeX</span>
+                <button type="button" class="bibtex-copy-btn">Copy</button>
+              </div>
+              <pre><code>@article{xu2026unicustom,
+  title={UniCustom: Unified Visual Conditioning for Multi-Reference Image Generation},
+  author={Xu, Yiyan and Wang, Qiulin and Wang, Wenjie and Mao, Yunyao and Wang, Xintao and Wan, Pengfei and Gai, Kun and Feng, Fuli},
+  journal={arXiv preprint arXiv:2605.12088},
+  year={2026}
+}</code></pre>
+            </div>
+          </div>
+        </li>
+
+        <!-- 3. PaperEval (AAAI 2026 Oral) -->
+        <li class="pub-item" id="pub-papereval" data-category="llm">
+          <button type="button" class="pub-thumb-btn" data-lightbox-src="assets/papers/papereval.png" data-lightbox-title="Navigating Through Paper Flood: Advancing LLM-Based Paper Evaluation Through Domain-Aware Retrieval and Latent Reasoning" aria-label="Enlarge framework diagram for PaperEval">
+            <img src="assets/papers/papereval.png" alt="Framework diagram of PaperEval" loading="lazy">
+            <span class="thumb-zoom-hint" aria-hidden="true">
+              <svg viewBox="0 0 18 18" width="13" height="13" fill="none">
+                <circle cx="8" cy="8" r="4.8" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M11.6 11.6 L15.5 15.5 M8 6 L8 10 M6 8 L10 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </span>
+          </button>
+
+          <div class="pub-body">
+            <div class="pub-meta">
+              <span class="venue-tag venue-highlight">AAAI 2026</span>
+              <span class="oral-badge">Oral</span>
+              <span class="cat-tag">LLMs</span>
+            </div>
+            <h3 class="pub-title">
+              <a href="https://arxiv.org/abs/2508.05129" target="_blank" rel="noopener">
+                Navigating Through Paper Flood: Advancing LLM-Based Paper Evaluation Through Domain-Aware Retrieval and Latent Reasoning
+              </a>
+            </h3>
+            <p class="pub-authors">
+              Wuqiang Zheng, <strong class="me">Yiyan Xu†</strong>, Xinyu Lin, Chongming Gao, Wenjie Wang†, Fuli Feng
+            </p>
+            <div class="pub-actions">
+              <a class="pub-link" href="https://arxiv.org/abs/2508.05129" target="_blank" rel="noopener">arXiv</a>
+              <button type="button" class="pub-link bibtex-toggle" aria-expanded="false">BibTeX</button>
+            </div>
+            <div class="bibtex-box" hidden>
+              <div class="bibtex-head">
+                <span>BibTeX</span>
+                <button type="button" class="bibtex-copy-btn">Copy</button>
+              </div>
+              <pre><code>@inproceedings{zheng2026navigating,
+  author={Wuqiang Zheng and Yiyan Xu and Xinyu Lin and Chongming Gao and Wenjie Wang and Fuli Feng},
+  title={Navigating Through Paper Flood: Advancing LLM-Based Paper Evaluation Through Domain-Aware Retrieval and Latent Reasoning},
+  booktitle={Fortieth AAAI Conference on Artificial Intelligence, Thirty-Eighth Conference on Innovative Applications of Artificial Intelligence, Sixteenth Symposium on Educational Advances in Artificial Intelligence, AAAI 2026, Singapore, January 20-27, 2026},
+  pages={35041--35049},
+  publisher={AAAI Press},
+  year={2026}
+}</code></pre>
+            </div>
+          </div>
+        </li>
+
+        <!-- 4. DRC (ACM MM 2025 Oral) -->
+        <li class="pub-item" id="pub-drc" data-category="visual">
+          <button type="button" class="pub-thumb-btn" data-lightbox-src="assets/papers/drc.png" data-lightbox-title="DRC: Enhancing Personalized Image Generation via Disentangled Representation Composition" aria-label="Enlarge overview figure for DRC">
+            <img src="assets/papers/drc.png" alt="Overview figure of DRC" loading="lazy">
+            <span class="thumb-zoom-hint" aria-hidden="true">
+              <svg viewBox="0 0 18 18" width="13" height="13" fill="none">
+                <circle cx="8" cy="8" r="4.8" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M11.6 11.6 L15.5 15.5 M8 6 L8 10 M6 8 L10 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </span>
+          </button>
+
+          <div class="pub-body">
+            <div class="pub-meta">
+              <span class="venue-tag venue-highlight">ACM MM 2025</span>
+              <span class="oral-badge">Oral</span>
+              <span class="cat-tag">Visual Generation</span>
+            </div>
+            <h3 class="pub-title">
+              <a href="https://arxiv.org/abs/2504.17349" target="_blank" rel="noopener">
+                DRC: Enhancing Personalized Image Generation via Disentangled Representation Composition
+              </a>
+            </h3>
+            <p class="pub-authors">
+              <strong class="me">Yiyan Xu</strong>, Wuqiang Zheng, Wenjie Wang, Fengbin Zhu, Xinting Hu, Yang Zhang, Fuli Feng, Tat-Seng Chua
+            </p>
+            <div class="pub-actions">
+              <a class="pub-link" href="https://arxiv.org/abs/2504.17349" target="_blank" rel="noopener">arXiv</a>
+              <a class="pub-link" href="https://github.com/ZhengWwwq/DRC" target="_blank" rel="noopener">Code</a>
+              <button type="button" class="pub-link bibtex-toggle" aria-expanded="false">BibTeX</button>
+            </div>
+            <div class="bibtex-box" hidden>
+              <div class="bibtex-head">
+                <span>BibTeX</span>
+                <button type="button" class="bibtex-copy-btn">Copy</button>
+              </div>
+              <pre><code>@inproceedings{xu2025drc,
+  author={Yiyan Xu and Wuqiang Zheng and Wenjie Wang and Fengbin Zhu and Xinting Hu and Yang Zhang and Fuli Feng and Tat-Seng Chua},
+  title={DRC: Enhancing Personalized Image Generation via Disentangled Representation Composition},
+  booktitle={Proceedings of the 33rd ACM International Conference on Multimedia, MM 2025, Dublin, Ireland, October 27-31, 2025},
+  pages={9667--9676},
+  publisher={ACM},
+  year={2025}
+}</code></pre>
+            </div>
+          </div>
+        </li>
+
+        <!-- 5. Personalized Generation Survey (ACL 2025) -->
+        <li class="pub-item" id="pub-survey" data-category="visual">
+          <button type="button" class="pub-thumb-btn" data-lightbox-src="assets/papers/pgen-survey.png" data-lightbox-title="Personalized Generation in Large Model Era: A Survey" aria-label="Enlarge overview figure for Personalized Generation Survey">
+            <img src="assets/papers/pgen-survey.png" alt="Workflow diagram of Personalized Generation Survey" loading="lazy">
+            <span class="thumb-zoom-hint" aria-hidden="true">
+              <svg viewBox="0 0 18 18" width="13" height="13" fill="none">
+                <circle cx="8" cy="8" r="4.8" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M11.6 11.6 L15.5 15.5 M8 6 L8 10 M6 8 L10 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </span>
+          </button>
+
+          <div class="pub-body">
+            <div class="pub-meta">
+              <span class="venue-tag venue-highlight">ACL 2025</span>
+              <span class="cat-tag">Visual Generation</span>
+            </div>
+            <h3 class="pub-title">
+              <a href="https://arxiv.org/abs/2503.02614" target="_blank" rel="noopener">
+                Personalized Generation in Large Model Era: A Survey
+              </a>
+            </h3>
+            <p class="pub-authors">
+              <strong class="me">Yiyan Xu</strong>, Jinghao Zhang, Alireza Salemi, Xinting Hu, Wenjie Wang, Fuli Feng, Hamed Zamani, Xiangnan He, Tat-Seng Chua
+            </p>
+            <div class="pub-actions">
+              <a class="pub-link" href="https://arxiv.org/abs/2503.02614" target="_blank" rel="noopener">arXiv</a>
+              <button type="button" class="pub-link bibtex-toggle" aria-expanded="false">BibTeX</button>
+            </div>
+            <div class="bibtex-box" hidden>
+              <div class="bibtex-head">
+                <span>BibTeX</span>
+                <button type="button" class="bibtex-copy-btn">Copy</button>
+              </div>
+              <pre><code>@inproceedings{xu2025personalized,
+  author={Yiyan Xu and Jinghao Zhang and Alireza Salemi and Xinting Hu and Wenjie Wang and Fuli Feng and Hamed Zamani and Xiangnan He and Tat-Seng Chua},
+  title={Personalized Generation In Large Model Era: A Survey},
+  booktitle={Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), ACL 2025, Vienna, Austria, July 27 - August 1, 2025},
+  pages={24607--24649},
+  publisher={Association for Computational Linguistics},
+  year={2025}
+}</code></pre>
+            </div>
+          </div>
+        </li>
+
+        <!-- 6. Pigeon (WWW 2025 Oral) -->
+        <li class="pub-item" id="pub-pigeon" data-category="visual">
+          <button type="button" class="pub-thumb-btn" data-lightbox-src="assets/papers/pigeon.png" data-lightbox-title="Personalized Image Generation with Large Multimodal Models" aria-label="Enlarge overview figure for Pigeon">
+            <img src="assets/papers/pigeon.png" alt="Framework diagram of Pigeon" loading="lazy">
+            <span class="thumb-zoom-hint" aria-hidden="true">
+              <svg viewBox="0 0 18 18" width="13" height="13" fill="none">
+                <circle cx="8" cy="8" r="4.8" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M11.6 11.6 L15.5 15.5 M8 6 L8 10 M6 8 L10 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </span>
+          </button>
+
+          <div class="pub-body">
+            <div class="pub-meta">
+              <span class="venue-tag venue-highlight">WWW 2025</span>
+              <span class="oral-badge">Oral</span>
+              <span class="cat-tag">Visual Generation</span>
+            </div>
+            <h3 class="pub-title">
+              <a href="https://arxiv.org/abs/2410.14170" target="_blank" rel="noopener">
+                Personalized Image Generation with Large Multimodal Models
+              </a>
+            </h3>
+            <p class="pub-authors">
+              <strong class="me">Yiyan Xu</strong>, Wenjie Wang, Yang Zhang, Biao Tang, Peng Yan, Fuli Feng, Xiangnan He
+            </p>
+            <div class="pub-actions">
+              <a class="pub-link" href="https://arxiv.org/abs/2410.14170" target="_blank" rel="noopener">arXiv</a>
+              <a class="pub-link" href="https://github.com/YiyanXu/Pigeon" target="_blank" rel="noopener">Code</a>
+              <button type="button" class="pub-link bibtex-toggle" aria-expanded="false">BibTeX</button>
+            </div>
+            <div class="bibtex-box" hidden>
+              <div class="bibtex-head">
+                <span>BibTeX</span>
+                <button type="button" class="bibtex-copy-btn">Copy</button>
+              </div>
+              <pre><code>@inproceedings{xu2025personalized,
+  author={Yiyan Xu and Wenjie Wang and Yang Zhang and Biao Tang and Peng Yan and Fuli Feng and Xiangnan He},
+  title={Personalized Image Generation with Large Multimodal Models},
+  booktitle={Proceedings of the ACM on Web Conference 2025, WWW 2025, Sydney, NSW, Australia, 28 April 2025 - 2 May 2025},
+  pages={264--274},
+  publisher={ACM},
+  year={2025}
+}</code></pre>
+            </div>
+          </div>
+        </li>
+
+        <!-- 7. DiFashion (SIGIR 2024) -->
+        <li class="pub-item" id="pub-difashion" data-category="visual">
+          <button type="button" class="pub-thumb-btn" data-lightbox-src="assets/papers/difashion.png" data-lightbox-title="Diffusion Models for Generative Outfit Recommendation" aria-label="Enlarge overview figure for DiFashion">
+            <img src="assets/papers/difashion.png" alt="Overview figure of DiFashion" loading="lazy">
+            <span class="thumb-zoom-hint" aria-hidden="true">
+              <svg viewBox="0 0 18 18" width="13" height="13" fill="none">
+                <circle cx="8" cy="8" r="4.8" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M11.6 11.6 L15.5 15.5 M8 6 L8 10 M6 8 L10 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </span>
+          </button>
+
+          <div class="pub-body">
+            <div class="pub-meta">
+              <span class="venue-tag venue-highlight">SIGIR 2024</span>
+              <span class="cat-tag">Visual Generation</span>
+            </div>
+            <h3 class="pub-title">
+              <a href="https://arxiv.org/abs/2402.17279" target="_blank" rel="noopener">
+                Diffusion Models for Generative Outfit Recommendation
+              </a>
+            </h3>
+            <p class="pub-authors">
+              <strong class="me">Yiyan Xu</strong>, Wenjie Wang, Fuli Feng, Yunshan Ma, Jizhi Zhang, Xiangnan He
+            </p>
+            <div class="pub-actions">
+              <a class="pub-link" href="https://arxiv.org/abs/2402.17279" target="_blank" rel="noopener">arXiv</a>
+              <a class="pub-link" href="https://github.com/YiyanXu/DiFashion" target="_blank" rel="noopener">Code</a>
+              <button type="button" class="pub-link bibtex-toggle" aria-expanded="false">BibTeX</button>
+            </div>
+            <div class="bibtex-box" hidden>
+              <div class="bibtex-head">
+                <span>BibTeX</span>
+                <button type="button" class="bibtex-copy-btn">Copy</button>
+              </div>
+              <pre><code>@inproceedings{xu2024diffusion,
+  author={Yiyan Xu and Wenjie Wang and Fuli Feng and Yunshan Ma and Jizhi Zhang and Xiangnan He},
+  title={Diffusion Models for Generative Outfit Recommendation},
+  booktitle={Proceedings of the 47th International ACM SIGIR Conference on Research and Development in Information Retrieval, SIGIR 2024, Washington DC, USA, July 14-18, 2024},
+  pages={1350--1359},
+  publisher={ACM},
+  year={2024}
+}</code></pre>
+            </div>
+          </div>
+        </li>
+
+        <!-- 8. DDRM (SIGIR 2024) -->
+        <li class="pub-item" id="pub-ddrm" data-category="rec">
+          <button type="button" class="pub-thumb-btn" data-lightbox-src="assets/papers/ddrm.png" data-lightbox-title="Denoising Diffusion Recommender Model" aria-label="Enlarge framework diagram for DDRM">
+            <img src="assets/papers/ddrm.png" alt="Framework diagram of DDRM" loading="lazy">
+            <span class="thumb-zoom-hint" aria-hidden="true">
+              <svg viewBox="0 0 18 18" width="13" height="13" fill="none">
+                <circle cx="8" cy="8" r="4.8" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M11.6 11.6 L15.5 15.5 M8 6 L8 10 M6 8 L10 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </span>
+          </button>
+
+          <div class="pub-body">
+            <div class="pub-meta">
+              <span class="venue-tag venue-highlight">SIGIR 2024</span>
+              <span class="cat-tag">Recommendation</span>
+            </div>
+            <h3 class="pub-title">
+              <a href="https://dl.acm.org/doi/pdf/10.1145/3626772.3657825" target="_blank" rel="noopener">
+                Denoising Diffusion Recommender Model
+              </a>
+            </h3>
+            <p class="pub-authors">
+              Jujia Zhao, Wenjie Wang, <strong class="me">Yiyan Xu</strong>, Teng Sun, Fuli Feng, Tat-Seng Chua
+            </p>
+            <div class="pub-actions">
+              <a class="pub-link" href="https://dl.acm.org/doi/pdf/10.1145/3626772.3657825" target="_blank" rel="noopener">Paper</a>
+              <a class="pub-link" href="https://arxiv.org/abs/2401.06982" target="_blank" rel="noopener">arXiv</a>
+              <a class="pub-link" href="https://github.com/Polaris-JZ/DDRM" target="_blank" rel="noopener">Code</a>
+              <button type="button" class="pub-link bibtex-toggle" aria-expanded="false">BibTeX</button>
+            </div>
+            <div class="bibtex-box" hidden>
+              <div class="bibtex-head">
+                <span>BibTeX</span>
+                <button type="button" class="bibtex-copy-btn">Copy</button>
+              </div>
+              <pre><code>@inproceedings{zhao2024denoising,
+  author={Jujia Zhao and Wenjie Wang and Yiyan Xu and Teng Sun and Fuli Feng and Tat-Seng Chua},
+  title={Denoising Diffusion Recommender Model},
+  booktitle={Proceedings of the 47th International ACM SIGIR Conference on Research and Development in Information Retrieval, SIGIR 2024, Washington DC, USA, July 14-18, 2024},
+  pages={1370--1379},
+  publisher={ACM},
+  year={2024}
+}</code></pre>
+            </div>
+          </div>
+        </li>
+
+        <!-- 9. DiffRec (SIGIR 2023) -->
+        <li class="pub-item" id="pub-diffrec" data-category="rec">
+          <button type="button" class="pub-thumb-btn" data-lightbox-src="assets/papers/diffrec.png" data-lightbox-title="Diffusion Recommender Model" aria-label="Enlarge framework diagram for DiffRec">
+            <img src="assets/papers/diffrec.png" alt="Framework diagram of DiffRec" loading="lazy">
+            <span class="thumb-zoom-hint" aria-hidden="true">
+              <svg viewBox="0 0 18 18" width="13" height="13" fill="none">
+                <circle cx="8" cy="8" r="4.8" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M11.6 11.6 L15.5 15.5 M8 6 L8 10 M6 8 L10 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </span>
+          </button>
+
+          <div class="pub-body">
+            <div class="pub-meta">
+              <span class="venue-tag venue-highlight">SIGIR 2023</span>
+              <span class="cat-tag">Recommendation</span>
+            </div>
+            <h3 class="pub-title">
+              <a href="https://dl.acm.org/doi/pdf/10.1145/3539618.3591663" target="_blank" rel="noopener">
+                Diffusion Recommender Model
+              </a>
+            </h3>
+            <p class="pub-authors">
+              Wenjie Wang, <strong class="me">Yiyan Xu</strong>, Fuli Feng, Xinyu Lin, Xiangnan He, Tat-Seng Chua
+            </p>
+            <div class="pub-actions">
+              <a class="pub-link" href="https://dl.acm.org/doi/pdf/10.1145/3539618.3591663" target="_blank" rel="noopener">Paper</a>
+              <a class="pub-link" href="https://arxiv.org/abs/2304.04971" target="_blank" rel="noopener">arXiv</a>
+              <a class="pub-link" href="https://github.com/YiyanXu/DiffRec" target="_blank" rel="noopener">Code</a>
+              <button type="button" class="pub-link bibtex-toggle" aria-expanded="false">BibTeX</button>
+            </div>
+            <div class="bibtex-box" hidden>
+              <div class="bibtex-head">
+                <span>BibTeX</span>
+                <button type="button" class="bibtex-copy-btn">Copy</button>
+              </div>
+              <pre><code>@inproceedings{wang2023diffusion,
+  author={Wenjie Wang and Yiyan Xu and Fuli Feng and Xinyu Lin and Xiangnan He and Tat-Seng Chua},
+  title={Diffusion Recommender Model},
+  booktitle={Proceedings of the 46th International ACM SIGIR Conference on Research and Development in Information Retrieval, SIGIR 2023, Taipei, Taiwan, July 23-27, 2023},
+  pages={832--841},
+  publisher={ACM},
+  year={2023}
+}</code></pre>
+            </div>
+          </div>
+        </li>
+
+        <!-- 10. Mitigating Spurious Correlations (MIR 2023) -->
+        <li class="pub-item" id="pub-invcf" data-category="rec">
+          <button type="button" class="pub-thumb-btn" data-lightbox-src="assets/papers/invcf.png" data-lightbox-title="Mitigating Spurious Correlations for Self-Supervised Recommendation" aria-label="Enlarge framework diagram for Mitigating Spurious Correlations">
+            <img src="assets/papers/invcf.png" alt="Framework diagram of IFL" loading="lazy">
+            <span class="thumb-zoom-hint" aria-hidden="true">
+              <svg viewBox="0 0 18 18" width="13" height="13" fill="none">
+                <circle cx="8" cy="8" r="4.8" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M11.6 11.6 L15.5 15.5 M8 6 L8 10 M6 8 L10 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </span>
+          </button>
+
+          <div class="pub-body">
+            <div class="pub-meta">
+              <span class="venue-tag venue-highlight">MIR 2023</span>
+              <span class="cat-tag">Recommendation</span>
+            </div>
+            <h3 class="pub-title">
+              <a href="https://arxiv.org/abs/2212.04282" target="_blank" rel="noopener">
+                Mitigating Spurious Correlations for Self-Supervised Recommendation
+              </a>
+            </h3>
+            <p class="pub-authors">
+              Xinyu Lin*, <strong class="me">Yiyan Xu*</strong>, Wenjie Wang, Yang Zhang, Fuli Feng
+            </p>
+            <div class="pub-actions">
+              <a class="pub-link" href="https://arxiv.org/abs/2212.04282" target="_blank" rel="noopener">arXiv</a>
+              <button type="button" class="pub-link bibtex-toggle" aria-expanded="false">BibTeX</button>
+            </div>
+            <div class="bibtex-box" hidden>
+              <div class="bibtex-head">
+                <span>BibTeX</span>
+                <button type="button" class="bibtex-copy-btn">Copy</button>
+              </div>
+              <pre><code>@article{lin2023mitigating,
+  author={Xinyu Lin and Yiyan Xu and Wenjie Wang and Yang Zhang and Fuli Feng},
+  title={Mitigating Spurious Correlations for Self-supervised Recommendation},
+  journal={Mach. Intell. Res.},
+  volume={20},
+  number={2},
+  pages={263--275},
+  year={2023}
+}</code></pre>
+            </div>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- 03 Experience -->
+    <section class="section wrap reveal" id="experience">
+      <div class="section-head">
+        <div class="section-title-group">
+          <h2>Experience</h2>
+        </div>
+      </div>
+
+      <div class="exp-group">
+        <h3 class="exp-subhead">Research &amp; Industry</h3>
+        <ol class="exp-list">
+          <li class="exp-item" id="exp-jhu">
+            <div class="exp-icon">
+              <img src="assets/logos/jhu.svg" alt="Johns Hopkins University logo" width="34" height="34" loading="lazy">
+            </div>
+            <div class="exp-main">
+              <div class="exp-org">CCVL Research Group, Johns Hopkins University</div>
+              <div class="exp-role">Visiting Student · Working with <a class="inline-link" href="https://scholar.google.com/citations?user=Hbf-SoAAAAAJ&hl=en&oi=ao" target="_blank" rel="noopener">Sucheng Ren</a> and <a class="inline-link" href="https://scholar.google.com/citations?user=xShOcrsAAAAJ&hl=zh-CN" target="_blank" rel="noopener">Feng Wang</a>, advised by <a class="inline-link" href="https://scholar.google.com/citations?user=FJ-huxgAAAAJ&hl=en&oi=ao" target="_blank" rel="noopener">Prof. Alan Yuille</a></div>
+              <p class="exp-desc">Research on interactive video world models.</p>
+            </div>
+            <div class="exp-date">Oct 2026 — Now</div>
+          </li>
+
+          <li class="exp-item" id="exp-kling">
+            <div class="exp-icon">
+              <img src="assets/logos/kling.svg?v=2" alt="KlingAI logo" width="34" height="34" loading="lazy">
+            </div>
+            <div class="exp-main">
+              <div class="exp-org">KlingAI</div>
+              <div class="exp-role">Research Intern · Mentored by <a class="inline-link" href="https://scholar.google.com/citations?hl=en&user=3vvZdy8AAAAJ&view_op" target="_blank" rel="noopener">Qiulin Wang</a> and <a class="inline-link" href="https://scholar.google.com/citations?user=FQgZpQoAAAAJ&hl=en&oi=ao" target="_blank" rel="noopener">Xintao Wang</a></div>
+              <p class="exp-desc">Research on multi-reference image generation and code-driven video generation.</p>
+            </div>
+            <div class="exp-date">Jul 2025 — Oct 2026</div>
+          </li>
+
+          <li class="exp-item" id="exp-nus">
+            <div class="exp-icon">
+              <img src="assets/logos/nus.svg" alt="National University of Singapore logo" width="34" height="34" loading="lazy">
+            </div>
+            <div class="exp-main">
+              <div class="exp-org">NExT++ Center, National University of Singapore</div>
+              <div class="exp-role">Visiting Student · Advised by <a class="inline-link" href="https://scholar.google.com/citations?user=-rxzvfcAAAAJ&hl=en&oi=ao" target="_blank" rel="noopener">Dr. Fengbin Zhu</a> and <a class="inline-link" href="https://scholar.google.com/citations?user=Z9DWCBEAAAAJ&hl=en&oi=ao" target="_blank" rel="noopener">Prof. Tat-Seng Chua</a></div>
+              <p class="exp-desc">Research on personalized generation and generative recommendation.</p>
+            </div>
+            <div class="exp-date">Feb 2025 — Jul 2025</div>
+          </li>
+        </ol>
+      </div>
+
+      <div class="exp-group">
+        <h3 class="exp-subhead">Education</h3>
+        <ol class="exp-list">
+          <li class="exp-item">
+            <div class="exp-icon">
+              <img src="assets/logos/ustc.svg" alt="University of Science and Technology of China logo" width="34" height="34" loading="lazy">
+            </div>
+            <div class="exp-main">
+              <div class="exp-org">University of Science and Technology of China (USTC)</div>
+              <div class="exp-role">Ph.D. Student in Cyberspace Security</div>
+              <p class="exp-desc">Advised by <a class="inline-link" href="https://scholar.google.com/citations?user=Ma5DtmoAAAAJ&hl=en&oi=ao" target="_blank" rel="noopener">Prof. Wenjie Wang</a> and <a class="inline-link" href="https://scholar.google.com/citations?user=QePM4u8AAAAJ&hl=en" target="_blank" rel="noopener">Prof. Fuli Feng</a>.</p>
+            </div>
+            <div class="exp-date">Sep 2022 — Present</div>
+          </li>
+
+          <li class="exp-item">
+            <div class="exp-icon">
+              <img src="assets/logos/shu.svg" alt="Shanghai University logo" width="34" height="34" loading="lazy">
+            </div>
+            <div class="exp-main">
+              <div class="exp-org">Shanghai University (SHU)</div>
+              <div class="exp-role">B.S. in Mathematics and Applied Mathematics, QianWeiChang College</div>
+            </div>
+            <div class="exp-date">Sep 2018 — Jul 2022</div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 04 Honors & Services -->
+    <section class="section wrap reveal" id="honors-services">
+      <div class="section-head">
+        <div class="section-title-group">
+          <h2>Honors &amp; Services</h2>
+        </div>
+      </div>
+
+      <div class="two-col-editorial">
+        <div class="editorial-col">
+          <h3 class="exp-subhead">Honors &amp; Awards</h3>
+          <ul class="honors-list">
+            <li>
+              <span class="honor-name">
+                <svg class="mini-star" viewBox="0 0 16 16" width="13" height="13" fill="none" aria-hidden="true">
+                  <path d="M8 2 L9.5 6 L13.8 6.4 L10.5 9.2 L11.5 13.4 L8 11.1 L4.5 13.4 L5.5 9.2 L2.2 6.4 L6.5 6 Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/>
+                </svg>
+                National Scholarship <span class="muted">(Top 2%)</span>
+              </span>
+              <span class="honor-meta">USTC · 2025</span>
+            </li>
+            <li>
+              <span class="honor-name">
+                <svg class="mini-star" viewBox="0 0 16 16" width="13" height="13" fill="none" aria-hidden="true">
+                  <path d="M8 2 L9.5 6 L13.8 6.4 L10.5 9.2 L11.5 13.4 L8 11.1 L4.5 13.4 L5.5 9.2 L2.2 6.4 L6.5 6 Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/>
+                </svg>
+                Outstanding Graduate
+              </span>
+              <span class="honor-meta">SHU · 2022</span>
+            </li>
+            <li>
+              <span class="honor-name">
+                <svg class="mini-star" viewBox="0 0 16 16" width="13" height="13" fill="none" aria-hidden="true">
+                  <path d="M8 2 L9.5 6 L13.8 6.4 L10.5 9.2 L11.5 13.4 L8 11.1 L4.5 13.4 L5.5 9.2 L2.2 6.4 L6.5 6 Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/>
+                </svg>
+                Outstanding Student
+              </span>
+              <span class="honor-meta">SHU · 2020</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="editorial-col">
+          <h3 class="exp-subhead">Academic Services</h3>
+          <dl class="services-list">
+            <div class="service-row">
+              <dt>Conference Reviewer</dt>
+              <dd>CVPR, NeurIPS, MM, AAAI, SIGIR, WWW, WSDM, CIKM</dd>
+            </div>
+            <div class="service-row">
+              <dt>Invited Journal Reviewer</dt>
+              <dd>TIP, TCSVT, PR, TOIS, TKDE, TORS, TNNLS, TIST</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Editorial Footer -->
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-top">
+        <div>
+          <p class="footer-kicker">Nice to meet you!</p>
+          <button type="button" class="footer-email" data-copy="yiyanxu24@gmail.com" aria-label="Copy email address yiyanxu24@gmail.com">
+            yiyanxu24@gmail.com
+          </button>
+          <p class="footer-sub">Open to research collaborations and discussions on visual generation, multimodal reasoning, and world models.</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-links">
+          <a href="https://scholar.google.com/citations?user=D3EVI7YAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
+          <a href="https://github.com/YiyanXu" target="_blank" rel="noopener">GitHub</a>
+          <a href="mailto:yiyanxu24@gmail.com">Email</a>
+        </div>
+        <div class="footer-meta">
+          <span>Last updated November 2026</span>
+          <a class="back-top" href="#top">Back to top ↑</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal for Paper Framework Diagrams -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+    <div class="lightbox-backdrop" data-lightbox-close></div>
+    <div class="lightbox-dialog">
+      <div class="lightbox-header">
+        <h3 class="lightbox-title" id="lightbox-title"></h3>
+        <button type="button" class="lightbox-close" data-lightbox-close aria-label="Close diagram preview">
+          <svg viewBox="0 0 20 20" width="18" height="18" fill="none" aria-hidden="true">
+            <path d="M5 5 L15 15 M15 5 L5 15" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+      <div class="lightbox-stage">
+        <img id="lightbox-img" src="" alt="">
+      </div>
+    </div>
+  </div>
+
+  <!-- Minimal Copy Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js?v=3"></script>
+</body>
+</html>

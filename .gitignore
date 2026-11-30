@@ -1,0 +1,19 @@
+# Local AI guidance (not uploaded to GitHub)
+AGENTS.md
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Editors & IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs & temp files
+*.log
+tmp/
